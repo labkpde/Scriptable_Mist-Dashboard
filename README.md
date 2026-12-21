@@ -1,66 +1,66 @@
-# Scriptable Mist-Dashboard
+# Scriptable Mist Dashboard
 
-Ein Monitoring-Dashboard für eine Juniper-Mist-Site, das vollständig auf dem iPhone oder iPad in der App [Scriptable](https://scriptable.app) läuft. Es ist für das iPad Pro im Querformat optimiert und funktioniert auch auf dem iPhone und als Home-Screen-Widget.
+A monitoring dashboard for a Juniper Mist site that runs entirely on your iPhone or iPad in the [Scriptable](https://scriptable.app) app. It is optimized for the iPad Pro in landscape and also works on the iPhone and as a Home Screen widget.
 
-## Funktionen
+## Features
 
-- **Übersicht:** Geräte online, Clients, Alarme, Wi-Fi-SLE, Onboarding-Fehler und Client-Verlauf. Jede Kachel lässt sich antippen und führt zu den Details.
-- **Clients:** Liste mit Filtern (SSID, Band, AP, Signal, Suche) und Detailansicht mit Gerätetyp/OS, Onboarding-SLE und Verbindungsprotokoll.
-- **Geräte:** Access Points (Funkumgebung, SSIDs je Band, Clients, Nachbarn, Events) und Switches (Ports, PoE, LLDP-Nachbarn, Port-Konfiguration, Events).
-- **SLE:** Kennzahlen mit Verlauf, Ursachen (Classifier) und betroffene Clients.
-- **Alarme und Events:** Onboarding-Fehler, Client- und Geräte-Events sowie eine Ereignis-Zeitleiste.
-- **Widget:** zeigt die Site-Übersicht. Mit dem Widget-Parameter `sites` (oder `ampel`) zeigt es stattdessen eine Ampel über alle Sites der Organisation.
-- **Demo-Modus mit geführter Tour:** läuft mit erfundenen Testdaten, ganz ohne Mist-Zugang.
-- **Weiteres:** Hell- und Dunkelmodus, Deutsch und Englisch, ein Modus für Rot-Grün-Schwäche und ein anonymer Modus für Screenshots.
+- **Overview:** devices online, clients, alarms, Wi-Fi SLE, onboarding failures and client history. Every tile can be tapped to open the details.
+- **Clients:** list with filters (SSID, band, AP, signal, search) and a detail view with device type/OS, onboarding SLE and connection log.
+- **Devices:** access points (RF environment, SSIDs per band, clients, neighbors, events) and switches (ports, PoE, LLDP neighbors, port configuration, events).
+- **SLE:** metrics with history, causes (classifiers) and affected clients.
+- **Alarms and events:** onboarding failures, client and device events, and an event timeline.
+- **Widget:** shows the site overview. With the widget parameter `sites` (or `ampel`) it shows a traffic-light status of all sites in the organization instead.
+- **Demo mode with a guided tour:** runs on made-up test data, with no Mist access needed.
+- **More:** light and dark mode, German and English, a mode for red-green color deficiency, and an anonymous mode for screenshots.
 
-## Voraussetzungen
+## Requirements
 
-- iPhone oder iPad mit der kostenlosen App **Scriptable**.
-- Ein **Mist-API-Token**. Für das Dashboard reicht ein Token mit Leserechten (Rolle „Observer“). Nur der Knopf „Test jetzt ausführen“ (Marvis Minis) braucht Schreibrechte auf die Site (Rolle „Network Admin“ oder „Super User“). Mit einem Observer-Token meldet nur dieser Knopf einen 403-Fehler.
+- An iPhone or iPad with the free **Scriptable** app.
+- A **Mist API token**. A read-only token (role "Observer") is enough for the dashboard. Only the "Run test now" button (Marvis Minis) needs write access to the site (role "Network Admin" or "Super User"). With an Observer token, only that button reports a 403 error.
 
 ## Installation
 
-1. Scriptable aus dem App Store installieren.
-2. Den Inhalt von [`Mist_Dashboard.js`](Mist_Dashboard.js) kopieren. Am einfachsten geht das über die Ansicht „Raw“ auf GitHub.
-3. In Scriptable mit **+** ein neues Skript anlegen, den Inhalt einfügen und das Skript zum Beispiel „Mist Dashboard“ nennen.
-   Alternativ die Datei direkt in den Ordner *iCloud Drive → Scriptable* legen.
-4. Das Skript starten.
+1. Install Scriptable from the App Store.
+2. Copy the contents of [`Mist_Dashboard.js`](Mist_Dashboard.js). The easiest way is the "Raw" view on GitHub.
+3. In Scriptable, tap **+** to create a new script, paste the contents and name the script, for example, "Mist Dashboard".
+   Alternatively, put the file directly into the *iCloud Drive → Scriptable* folder.
+4. Run the script.
 
-## Erster Start
+## First launch
 
-Beim ersten Start fragt das Skript, ob es sich mit Mist verbinden oder die Demo zeigen soll. Zum Verbinden:
+On first launch the script asks whether to connect to Mist or show the demo. To connect:
 
-1. die Mist-Cloud wählen (z. B. EMEA 01 = `https://api.eu.mist.com`),
-2. den API-Token eingeben,
-3. Organisation und Site wählen.
+1. choose your Mist cloud (e.g. EMEA 01 = `https://api.eu.mist.com`),
+2. enter your API token,
+3. choose the organization and site.
 
-Der Token wird ausschließlich in der **iOS-Keychain** gespeichert, nicht im Skript. Token, Cloud, Organisation und Site lassen sich später in den Einstellungen ändern.
+The token is stored only in the **iOS Keychain**, never in the script. You can change the token, cloud, organization and site later in the settings.
 
-## Widget einrichten
+## Setting up the widget
 
-1. Auf dem Home-Screen ein Scriptable-Widget hinzufügen.
-2. Das Widget bearbeiten und als Skript „Mist Dashboard“ wählen.
-3. Optional als Parameter `sites` eintragen, damit das Widget die Ampel über alle Sites zeigt.
+1. Add a Scriptable widget to your Home Screen.
+2. Edit the widget and choose "Mist Dashboard" as the script.
+3. Optionally enter `sites` as the parameter to show the traffic-light status of all sites.
 
-## Konfiguration
+## Configuration
 
-Oben im Skript steht der Block `CONFIG`. Normalerweise muss dort nichts geändert werden. Die wichtigsten Einstellungen:
+The `CONFIG` block is at the top of the script. Usually nothing needs to be changed there. The most important settings:
 
-| Einstellung | Bedeutung |
+| Setting | Meaning |
 |---|---|
-| `API_HOST`, `ORG_ID`, `SITE_ID` | leer lassen: Sie werden beim ersten Start abgefragt. |
-| `REFRESH_SEC` | Intervall der automatischen Aktualisierung in Sekunden (Standard 60). Mist erlaubt 5000 API-Aufrufe pro Stunde und Token. |
-| `HISTORY_HOURS` | wie lange der Client-Verlauf lokal gespeichert wird (Standard 24). |
-| `RESET` | `true` fragt beim nächsten Start Token, Cloud, Org und Site neu ab. |
-| `ANON_WORDS` | zusätzliche Begriffe, die der anonyme Modus durch „Demo“ ersetzt. |
+| `API_HOST`, `ORG_ID`, `SITE_ID` | leave empty: they are asked for on first launch. |
+| `REFRESH_SEC` | automatic refresh interval in seconds (default 60). Mist allows 5,000 API calls per hour per token. |
+| `HISTORY_HOURS` | how long the client history is kept locally (default 24). |
+| `RESET` | `true` asks for token, cloud, org and site again on the next launch. |
+| `ANON_WORDS` | additional terms that the anonymous mode replaces with "Demo". |
 
-## Datenschutz
+## Privacy
 
-- Das Dashboard fragt die Mist-API nur lesend (GET) ab. Einzige Ausnahme ist der Start eines Marvis-Minis-Tests per POST.
-- Alle Daten bleiben auf dem Gerät. Es gibt keinen eigenen Server und keine Weitergabe an Dritte.
+- The dashboard only reads from the Mist API (GET). The only exception is starting a Marvis Minis test via POST.
+- All data stays on the device. There is no server of its own and nothing is shared with third parties.
 
-## Hinweise
+## Notes
 
-Die Herstellerzuordnung über die MAC-Adresse (OUI) nutzt einen Auszug der IEEE-Liste aus dem npm-Paket „oui-data“ (BSD-2-Clause).
+The vendor lookup by MAC address (OUI) uses an excerpt of the IEEE list from the npm package "oui-data" (BSD-2-Clause).
 
-Dies ist ein privates Projekt und steht in keiner Verbindung zu Juniper Networks. „Juniper“ und „Mist“ sind Marken ihrer jeweiligen Inhaber.
+This is a private project and is not affiliated with Juniper Networks. "Juniper" and "Mist" are trademarks of their respective owners.
