@@ -4,6 +4,8 @@
 
 A monitoring dashboard for a Juniper Mist site that runs entirely on your iPhone or iPad in the [Scriptable](https://scriptable.app) app. It is optimized for the iPad Pro in landscape and also works on the iPhone and as a Home Screen widget.
 
+**Current version:** 1.38.1 · [Changelog](CHANGELOG.md) · [Releases](https://github.com/labkpde/Scriptable_Mist-Dashboard/releases)
+
 ## Features
 
 - **Overview:** devices online, clients, alarms, Wi-Fi SLE, onboarding failures and client history. Every tile can be tapped to open the details.
@@ -55,6 +57,10 @@ The `CONFIG` block is at the top of the script. Usually nothing needs to be chan
 | `HISTORY_HOURS` | how long the client history is kept locally (default 24). |
 | `RESET` | `true` asks for token, cloud, org and site again on the next launch. |
 | `ANON_WORDS` | additional terms that the anonymous mode replaces with "Demo". |
+
+## Updating
+
+Replace the contents of the script in Scriptable with the new version of `Mist_Dashboard.js`. Your token and settings stay in the Keychain. What changed in each version is listed in the [changelog](CHANGELOG.md).
 
 ## Privacy
 

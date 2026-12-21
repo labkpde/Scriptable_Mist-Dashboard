@@ -4,6 +4,8 @@
 
 Ein Monitoring-Dashboard für eine Juniper-Mist-Site, das vollständig auf dem iPhone oder iPad in der App [Scriptable](https://scriptable.app) läuft. Es ist für das iPad Pro im Querformat optimiert und funktioniert auch auf dem iPhone und als Home-Screen-Widget.
 
+**Aktuelle Version:** 1.38.1 · [Änderungsprotokoll](CHANGELOG.de.md) · [Releases](https://github.com/labkpde/Scriptable_Mist-Dashboard/releases)
+
 ## Funktionen
 
 - **Übersicht:** Geräte online, Clients, Alarme, Wi-Fi-SLE, Onboarding-Fehler und Client-Verlauf. Jede Kachel lässt sich antippen und führt zu den Details.
@@ -55,6 +57,10 @@ Oben im Skript steht der Block `CONFIG`. Normalerweise muss dort nichts geänder
 | `HISTORY_HOURS` | wie lange der Client-Verlauf lokal gespeichert wird (Standard 24). |
 | `RESET` | `true` fragt beim nächsten Start Token, Cloud, Org und Site neu ab. |
 | `ANON_WORDS` | zusätzliche Begriffe, die der anonyme Modus durch „Demo“ ersetzt. |
+
+## Aktualisieren
+
+Den Inhalt des Skripts in Scriptable durch die neue Fassung von `Mist_Dashboard.js` ersetzen. Token und Einstellungen bleiben in der Keychain erhalten. Was sich in jeder Version geändert hat, steht im [Änderungsprotokoll](CHANGELOG.de.md).
 
 ## Datenschutz
 
