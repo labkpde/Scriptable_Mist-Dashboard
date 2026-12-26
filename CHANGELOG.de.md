@@ -4,6 +4,17 @@
 
 Alle wichtigen Änderungen am Mist Dashboard, die neueste Version zuerst. Das Skript zeigt dieselben Hinweise einmal nach einem Update und später unter Einstellungen.
 
+## 1.39.0 – 2026-12-26
+
+- Suche über alles: Das Feld „Suchen“ oben findet Clients, Access Points, Switches, Gateways und Sites der ganzen Organisation nach Name, MAC, IP, Seriennummer, Modell oder SSID. Liegt der Treffer an einer anderen Site, wechselt das Dashboard dorthin
+- Was hat sich geändert: Eine Leiste unter der Kopfzeile zeigt die Unterschiede zu deinem letzten Besuch der Site, etwa Geräte offline oder neu, andere Firmware, Neustarts, Umbenennungen oder ein anderer Uplink eines Access Points
+- iPhone: Untertitel der Karten bleiben rechts und brechen nur bei Bedarf um
+
+## 1.38.2 – 2026-12-20
+
+- Client-Verlauf: Signalstärke (RSSI) kommt jetzt zuerst aus Mist Insights, sonst aus den Ereignissen. Fehlt beides, steht dort der aktuelle Wert und warum es keinen Verlauf gibt
+- Datenrate: kleine Werte werden in kbit/s angezeigt statt als 0 Mbit/s, die Achse zeigt keine dreifache 0 mehr
+
 ## 1.38.1 – 2026-12-20
 
 - Zeitleiste: Liefert Mist die RRM-Ereignisliste nicht, zeigt die Spur „Funk (RRM)“ die RRM-Aktionen aus den Geräte-Events (Kanal- und Leistungswechsel) samt Hinweis. Die RRM-Abfrage probiert dafür mehrere Varianten
