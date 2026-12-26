@@ -67,8 +67,8 @@ Replace the contents of the script in Scriptable with the new version of `Mist_D
 - The dashboard only reads from the Mist API (GET). The only exception is starting a Marvis Minis test via POST.
 - All data stays on the device. There is no server of its own and nothing is shared with third parties.
 
-## Notes
+## License
 
-The vendor lookup by MAC address (OUI) uses an excerpt of the IEEE list from the npm package "oui-data" (BSD-2-Clause).
+[MIT](LICENSE). The icons come from [Lucide](https://lucide.dev) (ISC). The vendor lookup by MAC address (OUI) uses an excerpt of the IEEE list from the npm package "oui-data" (BSD-2-Clause). See [THIRD-PARTY-LICENSES.txt](THIRD-PARTY-LICENSES.txt).
 
 This is a private project and is not affiliated with Juniper Networks. "Juniper" and "Mist" are trademarks of their respective owners.

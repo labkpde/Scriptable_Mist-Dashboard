@@ -67,8 +67,8 @@ Den Inhalt des Skripts in Scriptable durch die neue Fassung von `Mist_Dashboard.
 - Das Dashboard fragt die Mist-API nur lesend (GET) ab. Einzige Ausnahme ist der Start eines Marvis-Minis-Tests per POST.
 - Alle Daten bleiben auf dem Gerät. Es gibt keinen eigenen Server und keine Weitergabe an Dritte.
 
-## Hinweise
+## Lizenz
 
-Die Herstellerzuordnung über die MAC-Adresse (OUI) nutzt einen Auszug der IEEE-Liste aus dem npm-Paket „oui-data“ (BSD-2-Clause).
+[MIT](LICENSE). Die Symbole stammen von [Lucide](https://lucide.dev) (ISC). Die Herstellerzuordnung über die MAC-Adresse (OUI) nutzt einen Auszug der IEEE-Liste aus dem npm-Paket „oui-data“ (BSD-2-Clause). Siehe [THIRD-PARTY-LICENSES.txt](THIRD-PARTY-LICENSES.txt).
 
 Dies ist ein privates Projekt und steht in keiner Verbindung zu Juniper Networks. „Juniper“ und „Mist“ sind Marken ihrer jeweiligen Inhaber.
