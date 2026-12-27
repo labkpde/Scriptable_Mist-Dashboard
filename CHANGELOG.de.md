@@ -4,6 +4,13 @@
 
 Alle wichtigen Änderungen am Mist Dashboard, die neueste Version zuerst. Das Skript zeigt dieselben Hinweise einmal nach einem Update und später unter Einstellungen.
 
+## 1.42.0 – 2026-12-27
+
+- Topologie: zeigt jetzt nur noch die von Mist verwalteten Geräte und den Weg ins Internet. Fremde Geräte wie Kameras oder Drucker blendest du mit „Auch fremde“ ein
+- Fremde Geräte bleiben sichtbar, wenn der Weg ins Internet oder die Verbindung zwischen verwalteten Geräten über sie läuft
+- Firmware: Ein fehlgeschlagener Versuch zählt nur, solange die vorgeschlagene Version noch aussteht. Ist sie installiert, gilt das Gerät als aktuell
+- Kartenköpfe auf dem iPad kürzen ihren Text, statt über den Rand zu laufen
+
 ## 1.41.1 – 2026-12-27
 
 - Firmware-Überblick auch aus der Geräteliste (Access Points, Switches, Gateways) erreichbar

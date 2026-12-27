@@ -4,6 +4,13 @@
 
 All notable changes to the Mist Dashboard. The newest version comes first. The script shows the same notes once after an update and later under Settings.
 
+## 1.42.0 – 2026-12-27
+
+- Topology: now shows only the devices managed by Mist and the path to the internet. Tap “Third-party too” to show other devices such as cameras or printers
+- Third-party devices stay visible if the path to the internet or the connection between managed devices runs through them
+- Firmware: a failed attempt only counts while the suggested version is still pending. Once it is installed, the device counts as up to date
+- Card headers on iPad shorten their text instead of running over the edge
+
 ## 1.41.1 – 2026-12-27
 
 - Firmware overview can also be opened from the device list (access points, switches, gateways)
