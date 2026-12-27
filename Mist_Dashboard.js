@@ -28,9 +28,10 @@
    ===================================================================== */
 
 // ------------------------- VERSION -----------------------------------
-const VERSION = "1.41.0";
+const VERSION = "1.41.1";
 // Was ist neu – die neueste Version zuerst. Erscheint einmal nach einem Update, später unter Einstellungen.
 const RELEASE_NOTES = [
+  { v: "1.41.1", date: "2026-12-27", de: ["Firmware-Überblick auch aus der Geräteliste (Access Points, Switches, Gateways) erreichbar"], en: ["Firmware overview can also be opened from the device list (access points, switches, gateways)"] },
   { v: "1.41.0", date: "2026-12-27", de: ["Firmware-Überblick: Für Access Points, Switches und Gateways stehen installierte und von Mist vorgeschlagene Version nebeneinander, für diese oder alle Sites. Laufende und fehlgeschlagene Updates werden angezeigt. Einstieg über den Chip „Firmware“ in der Karte Access Points", "PDF-Bericht: neues Kapitel „Firmware“, empfohlene und fehlgeschlagene Updates erscheinen auch unter „Was Aufmerksamkeit braucht“"], en: ["Firmware overview: installed and Mist-suggested version side by side for access points, switches and gateways, for this or all sites. Running and failed updates are shown. Open it via the “Firmware” chip in the Access Points card", "PDF report: new “Firmware” chapter, recommended and failed updates also appear under “What needs attention”"] },
   { v: "1.40.2", date: "2026-12-27", de: ["Suche: Antippen der Lupe fährt das Suchfeld direkt auf der Übersicht aus, ohne neue Seite. Die Treffer erscheinen darunter, Tippen daneben schließt die Suche"], en: ["Search: tapping the magnifying glass slides out the search field right on the overview, without a new page. The results appear below it, tapping outside closes the search"] },
   { v: "1.40.1", date: "2026-12-27", de: ["Suche steckt jetzt hinter der Lupe oben. Das spart Platz in der Kopfzeile, auf dem iPhone entfällt die eigene Suchzeile", "Kopfzeile wie im Central-Dashboard: Der Org-Name steht als kleine Zeile unter dem Site-Namen, bis 1180 px Breite zeigen die Knöpfe nur Symbole"], en: ["Search now sits behind the magnifier at the top. This saves space in the header, on iPhone the separate search row is gone", "Header like in the Central dashboard: the org name is a small line below the site name, up to 1180 px width the buttons show icons only"] },
@@ -2189,9 +2190,10 @@ function UI() {
   const FK = { fail: ["Update fehlgeschlagen", "c"], upd: ["Update empfohlen", "w"], run: ["Update läuft", "n"], na: ["keine Empfehlung", "n"], ok: ["aktuell", "g"] }, FT = { ap: "Access Points", switch: "Switches", gateway: "Gateways" };
   const fwCnt = (n, a, b) => n + " " + (n === 1 ? a : b);
   window.fwOpen = (k) => { const u = topV().ui; u.open = u.open === k ? "" : k; renderTop(); };
-  function setFw(f) {   // Chip in der Karte Access Points
-    const b = $("oFw"); if (!b) return;
-    b.innerHTML = '<span class="dot ' + (!f ? "n" : f.fail ? "c" : f.upd ? "w" : "g") + '"></span> ' + (!f ? "<span>Firmware</span>" : f.fail ? (f.upd ? "<span>" + fwCnt(f.upd, "Firmware-Update", "Firmware-Updates") + "</span>, " : "<span>Firmware:</span> ") + "<span>" + f.fail + " fehlgeschlagen</span>" : f.upd ? "<span>" + fwCnt(f.upd, "Firmware-Update", "Firmware-Updates") + "</span>" : f.run ? "<span>" + fwCnt(f.run, "Update läuft", "Updates laufen") + "</span>" : "<span>Firmware aktuell</span>") + " ›";
+  function setFw(f) { const b = $("oFw"); if (b) b.innerHTML = fwChip(f); }   // Chip in der Karte Access Points
+  function fwChip(f) {
+    if (f && !(f.upd + f.run + f.fail + f.ok + f.na)) f = null;
+    return '<span class="dot ' + (!f ? "n" : f.fail ? "c" : f.upd ? "w" : "g") + '"></span> ' + (!f ? "<span>Firmware</span>" : f.fail ? (f.upd ? "<span>" + fwCnt(f.upd, "Firmware-Update", "Firmware-Updates") + "</span>, " : "<span>Firmware:</span> ") + "<span>" + f.fail + " fehlgeschlagen</span>" : f.upd ? "<span>" + fwCnt(f.upd, "Firmware-Update", "Firmware-Updates") + "</span>" : f.run ? "<span>" + fwCnt(f.run, "Update läuft", "Updates laufen") + "</span>" : "<span>Firmware aktuell</span>") + " ›";
   }
   // ---------- Suche über alle Sites ----------
   const GK = { site: "Sites", ap: "Access Points", switch: "Switches", gateway: "Gateways", client: "Clients" };
@@ -3417,7 +3419,7 @@ function UI() {
         + (t === "ap" ? chip("Auslastung ≥ " + HOT + " % (" + all.filter((x) => x.on && x.umax >= HOT).length + ")", !!u.hot, "setUi('hot'," + (u.hot ? 0 : 1) + ")") + chip("≥ " + MANY + " Clients (" + all.filter((x) => (x.clients || 0) >= MANY).length + ")", !!u.many, "setUi('many'," + (u.many ? 0 : 1) + ")") : "") + "</div>";
       v.title = typeT[t] ? (t === "ap" ? "Access Points" : t === "switch" ? "Switches" : "Gateways") : t; $("dTitle").textContent = v.title;
       v.sub = l.length === all.length ? all.filter((x) => x.on).length + " von " + all.length + " online" : l.length + " von " + all.length + " " + (t === "ap" ? "Access Points" : t === "switch" ? "Switches" : "Gateways"); $("dSub").textContent = v.sub;
-      return '<div class="chips">' + [["ap", "Access Points"], ["switch", "Switches"], ["gateway", "Gateways"]].map((x) => chip(x[1] + " (" + d.list.filter((y) => y.type === x[0]).length + ")", t === x[0], "setUi('type','" + x[0] + "')")).join("") + (t === "switch" && all.length ? '<button class="chip"' + G({ view: "switches", title: "Switches" }) + ">PoE & Port-Fehler ›</button>" : "") + "</div>" + fH
+      return '<div class="chips">' + [["ap", "Access Points"], ["switch", "Switches"], ["gateway", "Gateways"]].map((x) => chip(x[1] + " (" + d.list.filter((y) => y.type === x[0]).length + ")", t === x[0], "setUi('type','" + x[0] + "')")).join("") + '<button class="chip"' + G({ view: "firmware", title: "Firmware", ui: { type: t } }) + ">" + fwChip(D && D.fw && D.fw.t ? D.fw.t[t] : null) + "</button>" + (t === "switch" && all.length ? '<button class="chip"' + G({ view: "switches", title: "Switches" }) + ">PoE & Port-Fehler ›</button>" : "") + "</div>" + fH
         + (phone() ? "" : '<div class="card" style="padding-top:8px">' + (l.length ? "<div class='tw'><table><thead><tr><th>Name</th><th>Modell</th><th>IP</th><th>Firmware</th>" + (t === "ap" ? "<th class='r'>Clients</th><th class='r'>max. Auslastung</th>" : "") + "<th class='r'>Laufzeit / zuletzt</th></tr></thead><tbody>"
         + l.map((x) => '<tr class="tap' + (x.on ? "" : " muted") + '"' + G({ view: "device", id: x.id, title: x.name }) + '><td class="nm"><span class="dot ' + (x.on ? "g" : "c") + '"></span> ' + esc(x.name) + "</td><td>" + esc(x.model) + '</td><td class="num">' + esc(x.ip || "–") + "</td><td>" + esc(x.ver || "–") + "</td>" + (t === "ap" ? '<td class="r num">' + (x.on ? nf(x.clients) : "–") + "</td>" + '<td class="r num">' + (x.on && x.umax >= 0 ? '<span style="color:' + (x.umax >= 50 ? "var(--warn)" : "var(--t2)") + '">' + x.umax + " %</span>" : "–") + "</td>" : "") + '<td class="r">' + (x.on ? dur(x.up) : x.seen ? ago(x.seen) : esc(x.status)) + "</td></tr>").join("") + "</tbody></table></div>" : '<div class="empty">Keine Geräte dieses Typs an der Site.</div>') + "</div>")
         + (phone() ? '<div class="card">' + (l.length ? l.map((x) => '<div class="item tap' + (x.on ? "" : " dim") + '"' + G({ view: "device", id: x.id, title: x.name }) + '><span class="dot ' + (x.on ? "g" : "c") + '"></span><div class="tx"><div class="tt">' + esc(x.name) + '</div><div class="dd">' + esc([x.model, x.ip, x.ver, x.type === "ap" && x.on && x.umax >= 0 ? "Auslastung " + x.umax + " %" : ""].filter(Boolean).join(" · ")) + '</div></div><div class="tm num">' + (t === "ap" && x.on ? nf(x.clients) + " Clients<br>" : "") + (x.on ? dur(x.up) : x.seen ? ago(x.seen) : esc(x.status)) + "</div></div>").join("") : '<div class="empty">Keine Geräte dieses Typs an der Site.</div>') + "</div>" : "");
@@ -3954,8 +3956,8 @@ function fwRow(d, sid, siteName) {
 // Kurzfassung für die Übersicht und Liste dieser Site (ohne zusätzliche Aufrufe außer den Versionen, alle 30 min)
 async function fwSum(tok) {
   await fwLoad(tok).catch(() => {}); if (!fwC.rec || (fwC.err && !Object.keys(fwC.rec).length)) return null;
-  const l = (cache.devs || []).filter((d) => fwType(d.type)).map((d) => fwRow(d, CONFIG.SITE_ID)), c = (k) => l.filter((x) => x.kind === k).length;
-  return { upd: c("upd"), run: c("run"), fail: c("fail"), ok: c("ok"), na: c("na") };
+  const l = (cache.devs || []).filter((d) => fwType(d.type)).map((d) => fwRow(d, CONFIG.SITE_ID)), sum = (L) => { const c = (k) => L.filter((x) => x.kind === k).length; return { upd: c("upd"), run: c("run"), fail: c("fail"), ok: c("ok"), na: c("na") }; };
+  return Object.assign(sum(l), { t: { ap: sum(l.filter((x) => x.type === "ap")), switch: sum(l.filter((x) => x.type === "switch")), gateway: sum(l.filter((x) => x.type === "gateway")) } });
 }
 async function viewFirmware(tok) {
   await fwLoad(tok, true).catch(() => {});

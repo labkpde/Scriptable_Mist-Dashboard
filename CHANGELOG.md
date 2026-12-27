@@ -4,6 +4,10 @@
 
 All notable changes to the Mist Dashboard. The newest version comes first. The script shows the same notes once after an update and later under Settings.
 
+## 1.41.1 – 2026-12-27
+
+- Firmware overview can also be opened from the device list (access points, switches, gateways)
+
 ## 1.41.0 – 2026-12-27
 
 - Firmware overview: installed and Mist-suggested version side by side for access points, switches and gateways, for this or all sites. Running and failed updates are shown. Open it via the “Firmware” chip in the Access Points card
