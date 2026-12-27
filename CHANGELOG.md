@@ -4,6 +4,13 @@
 
 All notable changes to the Mist Dashboard. The newest version comes first. The script shows the same notes once after an update and later under Settings.
 
+## 1.40.0 – 2026-12-27
+
+- Topology: new “Topology” button at the top and in the Access Points card. Shows how gateway, switches, access points and unmanaged devices are connected via LLDP, with own and remote port and speed on every link
+- Uplink detection: the path to the internet is detected via gateway and WAN port; you can also set a device as the path to the internet yourself
+- Zoom with buttons or pinch, search in large topologies, many access points are grouped
+- Client: new “Connection path” card in the overview: client with SSID, band, channel and signal → access point → switch ports → gateway → internet
+
 ## 1.39.0 – 2026-12-26
 
 - Search everything: the “Search” field at the top finds clients, access points, switches, gateways and sites of the whole organization by name, MAC, IP, serial number, model or SSID. If the result is at another site, the dashboard switches there

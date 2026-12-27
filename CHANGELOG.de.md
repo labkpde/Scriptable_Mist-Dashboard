@@ -4,6 +4,13 @@
 
 Alle wichtigen Änderungen am Mist Dashboard, die neueste Version zuerst. Das Skript zeigt dieselben Hinweise einmal nach einem Update und später unter Einstellungen.
 
+## 1.40.0 – 2026-12-27
+
+- Topologie: neuer Knopf „Topologie“ oben und in der Karte Access Points. Zeigt, wie Gateway, Switches, Access Points und nicht verwaltete Geräte per LLDP zusammenhängen, mit eigenem und entferntem Port an jeder Verbindung und der Geschwindigkeit
+- Uplink-Erkennung: Der Weg ins Internet wird über Gateway und WAN-Port erkannt; ein Gerät lässt sich auch selbst als Weg ins Internet festlegen
+- Zoom per Knopf oder mit zwei Fingern, Suche in großen Topologien, viele Access Points werden gebündelt
+- Client: neue Karte „Verbindungspfad“ in der Übersicht: Client mit SSID, Band, Kanal und Signal → Access Point → Switch-Ports → Gateway → Internet
+
 ## 1.39.0 – 2026-12-26
 
 - Suche über alles: Das Feld „Suchen“ oben findet Clients, Access Points, Switches, Gateways und Sites der ganzen Organisation nach Name, MAC, IP, Seriennummer, Modell oder SSID. Liegt der Treffer an einer anderen Site, wechselt das Dashboard dorthin
