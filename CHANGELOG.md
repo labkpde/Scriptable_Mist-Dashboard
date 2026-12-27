@@ -4,6 +4,20 @@
 
 All notable changes to the Mist Dashboard. The newest version comes first. The script shows the same notes once after an update and later under Settings.
 
+## 1.41.0 – 2026-12-27
+
+- Firmware overview: installed and Mist-suggested version side by side for access points, switches and gateways, for this or all sites. Running and failed updates are shown. Open it via the “Firmware” chip in the Access Points card
+- PDF report: new “Firmware” chapter, recommended and failed updates also appear under “What needs attention”
+
+## 1.40.2 – 2026-12-27
+
+- Search: tapping the magnifying glass slides out the search field right on the overview, without a new page. The results appear below it, tapping outside closes the search
+
+## 1.40.1 – 2026-12-27
+
+- Search now sits behind the magnifier at the top. This saves space in the header, on iPhone the separate search row is gone
+- Header like in the Central dashboard: the org name is a small line below the site name, up to 1180 px width the buttons show icons only
+
 ## 1.40.0 – 2026-12-27
 
 - Topology: new “Topology” button at the top and in the Access Points card. Shows how gateway, switches, access points and unmanaged devices are connected via LLDP, with own and remote port and speed on every link

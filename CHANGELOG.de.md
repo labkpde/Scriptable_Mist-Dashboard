@@ -4,6 +4,20 @@
 
 Alle wichtigen Änderungen am Mist Dashboard, die neueste Version zuerst. Das Skript zeigt dieselben Hinweise einmal nach einem Update und später unter Einstellungen.
 
+## 1.41.0 – 2026-12-27
+
+- Firmware-Überblick: Für Access Points, Switches und Gateways stehen installierte und von Mist vorgeschlagene Version nebeneinander, für diese oder alle Sites. Laufende und fehlgeschlagene Updates werden angezeigt. Einstieg über den Chip „Firmware“ in der Karte Access Points
+- PDF-Bericht: neues Kapitel „Firmware“, empfohlene und fehlgeschlagene Updates erscheinen auch unter „Was Aufmerksamkeit braucht“
+
+## 1.40.2 – 2026-12-27
+
+- Suche: Antippen der Lupe fährt das Suchfeld direkt auf der Übersicht aus, ohne neue Seite. Die Treffer erscheinen darunter, Tippen daneben schließt die Suche
+
+## 1.40.1 – 2026-12-27
+
+- Suche steckt jetzt hinter der Lupe oben. Das spart Platz in der Kopfzeile, auf dem iPhone entfällt die eigene Suchzeile
+- Kopfzeile wie im Central-Dashboard: Der Org-Name steht als kleine Zeile unter dem Site-Namen, bis 1180 px Breite zeigen die Knöpfe nur Symbole
+
 ## 1.40.0 – 2026-12-27
 
 - Topologie: neuer Knopf „Topologie“ oben und in der Karte Access Points. Zeigt, wie Gateway, Switches, Access Points und nicht verwaltete Geräte per LLDP zusammenhängen, mit eigenem und entferntem Port an jeder Verbindung und der Geschwindigkeit
