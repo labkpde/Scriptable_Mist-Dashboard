@@ -4,6 +4,15 @@
 
 All notable changes to the Mist Dashboard. The newest version comes first. The script shows the same notes once after an update and later under Settings.
 
+## 1.43.0 – 2026-12-29
+
+- Known topics: before the PDF report the dashboard asks which topics are already known. Known topics get a comment and a review date and appear with the comment in every report until then. You are asked again from the review date on or when a topic grows
+- Each topic shows its details, e.g. error count and neighbor per port. Tap to open the port, device or alarm. Switch port topics can be answered for all switches together or per switch
+- New info icon on devices, ports, alarms, service levels and firmware: tap it to see why a problem still exists
+- Alarms show who acknowledged them in Mist, when and with which note. The filter “Handled in Mist” collects them, and the report has its own section and no longer counts acknowledged alarms as open
+- iPad and iPhone share the answers via iCloud (Scriptable folder “Mist Dashboard”). Change or delete them under Settings > Known topics
+- iPhone: selection dialogs appear centered instead of as a narrow bubble
+
 ## 1.42.0 – 2026-12-27
 
 - Topology: now shows only the devices managed by Mist and the path to the internet. Tap “Third-party too” to show other devices such as cameras or printers

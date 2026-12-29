@@ -4,7 +4,7 @@
 
 A monitoring dashboard for a Juniper Mist site that runs entirely on your iPhone or iPad in the [Scriptable](https://scriptable.app) app. It is optimized for the iPad Pro in landscape and also works on the iPhone and as a Home Screen widget.
 
-**Current version:** 1.42.0 · [Changelog](CHANGELOG.md) · [Releases](https://github.com/labkpde/Scriptable_Mist-Dashboard/releases)
+**Current version:** 1.43.0 · [Changelog](CHANGELOG.md) · [Releases](https://github.com/labkpde/Scriptable_Mist-Dashboard/releases)
 
 ## Features
 
@@ -18,6 +18,8 @@ A monitoring dashboard for a Juniper Mist site that runs entirely on your iPhone
 - **Topology:** shows how gateway, switches, access points and unmanaged devices are connected via LLDP, with own and remote port and speed on every link, uplink detection, zoom and search. Shows only Mist-managed devices and the path to the internet by default, third-party devices on request.
 - **Connection path:** for every connected client, from SSID, band and signal via access point and switch ports to the internet.
 - **Firmware:** installed and Mist-suggested version for access points, switches and gateways of this or all sites, including running and failed updates. Also a chapter in the PDF report.
+- **Known topics:** before the PDF report the dashboard asks which topics are already known. They get a comment and a review date and appear with the comment in every report until then. iPad and iPhone share the answers via iCloud. Switch port topics can be answered per switch, and an info icon shows the explanation right in the dashboard.
+- **Acknowledged alarms:** shows who acknowledged an alarm in Mist, when and with which note, also in the PDF report.
 - **Widget:** shows the site overview. With the widget parameter `sites` (or `ampel`) it shows a traffic-light status of all sites in the organization instead.
 - **Demo mode with a guided tour:** runs on made-up test data, with no Mist access needed.
 - **More:** light and dark mode, German and English, a mode for red-green color deficiency, and an anonymous mode for screenshots.
@@ -70,7 +72,8 @@ Replace the contents of the script in Scriptable with the new version of `Mist_D
 ## Privacy
 
 - The dashboard only reads from the Mist API (GET). The only exception is starting a Marvis Minis test via POST.
-- All data stays on the device. There is no server of its own and nothing is shared with third parties.
+- There is no server of its own and nothing is shared with third parties. All data stays on the device, except for the known topics:
+- Comments and review dates for known topics are stored in the Scriptable folder in your iCloud Drive (subfolder "Mist Dashboard"), with device names in plain text, even in anonymous mode. Without iCloud they stay on the device.
 
 ## License
 

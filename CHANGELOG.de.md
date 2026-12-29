@@ -4,6 +4,15 @@
 
 Alle wichtigen Änderungen am Mist Dashboard, die neueste Version zuerst. Das Skript zeigt dieselben Hinweise einmal nach einem Update und später unter Einstellungen.
 
+## 1.43.0 – 2026-12-29
+
+- Bekannte Themen: Vor dem PDF-Bericht fragt das Dashboard, welche Themen schon bekannt sind. Bekannte Themen bekommen einen Kommentar und ein Review-Datum und stehen bis dahin mit Kommentar in jedem Bericht. Gefragt wird wieder ab dem Review-Datum oder wenn ein Thema größer wird
+- Jedes Thema zeigt die Einzelheiten, z. B. Fehlerzahl und Nachbar je Port. Antippen öffnet Port, Gerät oder Alarm. Themen zu Switch-Ports lassen sich für alle Switches zusammen oder je Switch beantworten
+- Neues Info-Symbol an Geräten, Ports, Alarmen, Service Levels und Firmware: Antippen zeigt, warum ein Problem noch besteht
+- Alarme zeigen, wer sie in Mist bestätigt hat, wann und mit welcher Notiz. Der Filter „In Mist bearbeitet“ sammelt sie, der Bericht hat dafür einen eigenen Abschnitt und zählt bestätigte Alarme nicht mehr als offen
+- iPad und iPhone teilen sich die Antworten über iCloud (Scriptable-Ordner „Mist Dashboard“). Ändern und löschen unter Einstellungen > Bekannte Themen
+- iPhone: Auswahlfenster erscheinen mittig statt als schmale Sprechblase
+
 ## 1.42.0 – 2026-12-27
 
 - Topologie: zeigt jetzt nur noch die von Mist verwalteten Geräte und den Weg ins Internet. Fremde Geräte wie Kameras oder Drucker blendest du mit „Auch fremde“ ein
