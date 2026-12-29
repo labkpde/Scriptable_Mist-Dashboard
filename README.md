@@ -4,13 +4,14 @@
 
 A monitoring dashboard for a Juniper Mist site that runs entirely on your iPhone or iPad in the [Scriptable](https://scriptable.app) app. It is optimized for the iPad Pro in landscape and also works on the iPhone and as a Home Screen widget.
 
-**Current version:** 1.43.0 · [Changelog](CHANGELOG.md) · [Releases](https://github.com/labkpde/Scriptable_Mist-Dashboard/releases)
+**Current version:** 1.44.0 · [Changelog](CHANGELOG.md) · [Releases](https://github.com/labkpde/Scriptable_Mist-Dashboard/releases)
 
 ## Features
 
 - **Overview:** devices online, clients, alarms, Wi-Fi SLE, onboarding failures and client history. Every tile can be tapped to open the details.
 - **Clients:** list with filters (SSID, band, AP, signal, search) and a detail view with device type/OS, onboarding SLE and connection log.
 - **Devices:** access points (RF environment, SSIDs per band, clients, neighbors, events) and switches (ports, PoE, LLDP neighbors, port configuration, events).
+- **SSIDs per access point:** a table shows which access point broadcasts which SSID, whether it was created on the site or assigned through an org template, and at what power it transmits on each band. Access points are arranged by device profile, and profiles can be collapsed. Mist does not report broadcasting directly, so it is derived from the WLAN configuration and the state of the radios.
 - **SLE:** metrics with history, causes (classifiers) and affected clients.
 - **Alarms and events:** onboarding failures, client and device events, and an event timeline.
 - **Search everything:** tap the magnifier at the top, the search field slides out right on the overview and finds clients, access points, switches, gateways and sites of the whole organization by name, MAC, IP, serial number, model or SSID, and switches the site if needed.

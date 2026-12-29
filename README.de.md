@@ -4,13 +4,14 @@
 
 Ein Monitoring-Dashboard für eine Juniper-Mist-Site, das vollständig auf dem iPhone oder iPad in der App [Scriptable](https://scriptable.app) läuft. Es ist für das iPad Pro im Querformat optimiert und funktioniert auch auf dem iPhone und als Home-Screen-Widget.
 
-**Aktuelle Version:** 1.43.0 · [Änderungsprotokoll](CHANGELOG.de.md) · [Releases](https://github.com/labkpde/Scriptable_Mist-Dashboard/releases)
+**Aktuelle Version:** 1.44.0 · [Änderungsprotokoll](CHANGELOG.de.md) · [Releases](https://github.com/labkpde/Scriptable_Mist-Dashboard/releases)
 
 ## Funktionen
 
 - **Übersicht:** Geräte online, Clients, Alarme, Wi-Fi-SLE, Onboarding-Fehler und Client-Verlauf. Jede Kachel lässt sich antippen und führt zu den Details.
 - **Clients:** Liste mit Filtern (SSID, Band, AP, Signal, Suche) und Detailansicht mit Gerätetyp/OS, Onboarding-SLE und Verbindungsprotokoll.
 - **Geräte:** Access Points (Funkumgebung, SSIDs je Band, Clients, Nachbarn, Events) und Switches (Ports, PoE, LLDP-Nachbarn, Port-Konfiguration, Events).
+- **SSIDs je Access Point:** Eine Tabelle zeigt, welcher Access Point welche SSID ausstrahlt, ob sie auf der Site angelegt oder per Org-Template zugewiesen ist und mit welcher Leistung er je Band sendet. Die Access Points sind nach Geräteprofil geordnet, Profile lassen sich einklappen. Mist meldet die Ausstrahlung nicht direkt, sie ergibt sich aus der WLAN-Konfiguration und dem Zustand der Funkmodule.
 - **SLE:** Kennzahlen mit Verlauf, Ursachen (Classifier) und betroffene Clients.
 - **Alarme und Events:** Onboarding-Fehler, Client- und Geräte-Events sowie eine Ereignis-Zeitleiste.
 - **Suche über alles:** Lupe oben antippen, das Suchfeld fährt direkt auf der Übersicht aus und findet Clients, Access Points, Switches, Gateways und Sites der ganzen Organisation nach Name, MAC, IP, Seriennummer, Modell oder SSID und wechselt bei Bedarf die Site.

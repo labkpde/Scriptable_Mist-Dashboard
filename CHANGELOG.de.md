@@ -4,6 +4,13 @@
 
 Alle wichtigen Änderungen am Mist Dashboard, die neueste Version zuerst. Das Skript zeigt dieselben Hinweise einmal nach einem Update und später unter Einstellungen.
 
+## 1.44.0 – 2026-12-29
+
+- Neu: „SSIDs je Access Point“ in der Liste der Access Points. Eine Tabelle zeigt auf einen Blick, welcher Access Point welche SSID ausstrahlt, dazu die Sendeleistung je Band
+- Unter jedem Punkt steht, ob die SSID auf der Site angelegt oder ihr per Org-Template zugewiesen ist
+- Die Access Points sind nach Geräteprofil geordnet, wahlweise nach Name. Profile lassen sich über das Dreieck einklappen, dann steht je SSID die Anzahl da. Antippen öffnet den Access Point
+- Access Point: Die Liste der SSIDs berücksichtigt jetzt auch Labels und Geräteprofile
+
 ## 1.43.0 – 2026-12-29
 
 - Bekannte Themen: Vor dem PDF-Bericht fragt das Dashboard, welche Themen schon bekannt sind. Bekannte Themen bekommen einen Kommentar und ein Review-Datum und stehen bis dahin mit Kommentar in jedem Bericht. Gefragt wird wieder ab dem Review-Datum oder wenn ein Thema größer wird

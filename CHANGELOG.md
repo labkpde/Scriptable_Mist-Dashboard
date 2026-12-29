@@ -4,6 +4,13 @@
 
 All notable changes to the Mist Dashboard. The newest version comes first. The script shows the same notes once after an update and later under Settings.
 
+## 1.44.0 – 2026-12-29
+
+- New: “SSIDs per access point” in the access point list. One table shows which access point broadcasts which SSID, plus the transmit power per band
+- Below each dot you see whether the SSID was created on the site or assigned to it through an org template
+- Access points are arranged by device profile, or by name if you prefer. Profiles can be collapsed with the triangle and then show the count per SSID. Tap an access point to open it
+- Access point: the SSID list now also takes labels and device profiles into account
+
 ## 1.43.0 – 2026-12-29
 
 - Known topics: before the PDF report the dashboard asks which topics are already known. Known topics get a comment and a review date and appear with the comment in every report until then. You are asked again from the review date on or when a topic grows
