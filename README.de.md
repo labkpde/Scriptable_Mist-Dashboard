@@ -4,7 +4,7 @@
 
 Ein Monitoring-Dashboard für eine Juniper-Mist-Site, das vollständig auf dem iPhone oder iPad in der App [Scriptable](https://scriptable.app) läuft. Es ist für das iPad Pro im Querformat optimiert und funktioniert auch auf dem iPhone und als Home-Screen-Widget.
 
-**Aktuelle Version:** 1.44.0 · [Änderungsprotokoll](CHANGELOG.de.md) · [Releases](https://github.com/labkpde/Scriptable_Mist-Dashboard/releases)
+**Aktuelle Version:** 1.45.0 · [Änderungsprotokoll](CHANGELOG.de.md) · [Releases](https://github.com/labkpde/Scriptable_Mist-Dashboard/releases)
 
 ## Funktionen
 
@@ -21,6 +21,7 @@ Ein Monitoring-Dashboard für eine Juniper-Mist-Site, das vollständig auf dem i
 - **Firmware:** installierte und von Mist vorgeschlagene Version für Access Points, Switches und Gateways dieser oder aller Sites, mit laufenden und fehlgeschlagenen Updates. Auch als Kapitel im PDF-Bericht.
 - **Bekannte Themen:** Vor dem PDF-Bericht fragt das Dashboard, welche Themen schon bekannt sind. Sie bekommen einen Kommentar und ein Review-Datum und stehen bis dahin mit Kommentar in jedem Bericht. iPad und iPhone teilen sich die Antworten über iCloud. Themen zu Switch-Ports lassen sich je Switch beantworten, und ein Info-Symbol zeigt die Erklärung auch direkt im Dashboard.
 - **Bestätigte Alarme:** zeigt, wer einen Alarm in Mist bestätigt hat, wann und mit welcher Notiz, auch im PDF-Bericht.
+- **Kopieren:** Langer Druck kopiert MAC-Adresse, IP-Adresse, Name, Seriennummer und andere Angaben. In Listen und in der Topologie erscheint eine Auswahl.
 - **Widget:** zeigt die Site-Übersicht. Mit dem Widget-Parameter `sites` (oder `ampel`) zeigt es stattdessen eine Ampel über alle Sites der Organisation.
 - **Demo-Modus mit geführter Tour:** läuft mit erfundenen Testdaten, ganz ohne Mist-Zugang.
 - **Weiteres:** Hell- und Dunkelmodus, Deutsch und Englisch, ein Modus für Rot-Grün-Schwäche und ein anonymer Modus für Screenshots.

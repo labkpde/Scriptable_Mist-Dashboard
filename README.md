@@ -4,7 +4,7 @@
 
 A monitoring dashboard for a Juniper Mist site that runs entirely on your iPhone or iPad in the [Scriptable](https://scriptable.app) app. It is optimized for the iPad Pro in landscape and also works on the iPhone and as a Home Screen widget.
 
-**Current version:** 1.44.0 · [Changelog](CHANGELOG.md) · [Releases](https://github.com/labkpde/Scriptable_Mist-Dashboard/releases)
+**Current version:** 1.45.0 · [Changelog](CHANGELOG.md) · [Releases](https://github.com/labkpde/Scriptable_Mist-Dashboard/releases)
 
 ## Features
 
@@ -21,6 +21,7 @@ A monitoring dashboard for a Juniper Mist site that runs entirely on your iPhone
 - **Firmware:** installed and Mist-suggested version for access points, switches and gateways of this or all sites, including running and failed updates. Also a chapter in the PDF report.
 - **Known topics:** before the PDF report the dashboard asks which topics are already known. They get a comment and a review date and appear with the comment in every report until then. iPad and iPhone share the answers via iCloud. Switch port topics can be answered per switch, and an info icon shows the explanation right in the dashboard.
 - **Acknowledged alarms:** shows who acknowledged an alarm in Mist, when and with which note, also in the PDF report.
+- **Copy:** touch and hold to copy the MAC address, IP address, name, serial number and other details. Lists and the topology offer a choice.
 - **Widget:** shows the site overview. With the widget parameter `sites` (or `ampel`) it shows a traffic-light status of all sites in the organization instead.
 - **Demo mode with a guided tour:** runs on made-up test data, with no Mist access needed.
 - **More:** light and dark mode, German and English, a mode for red-green color deficiency, and an anonymous mode for screenshots.
