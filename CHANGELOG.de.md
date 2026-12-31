@@ -4,6 +4,10 @@
 
 Alle wichtigen Änderungen am Mist Dashboard, die neueste Version zuerst. Das Skript zeigt dieselben Hinweise einmal nach einem Update und später unter Einstellungen.
 
+## 1.45.0 – 2026-12-31
+
+- Lange drücken kopiert: MAC-Adresse, IP-Adresse, Name, Seriennummer und andere Angaben auf der Seite eines Clients oder Geräts. In Listen und in der Topologie wählst du aus, was kopiert wird
+
 ## 1.44.0 – 2026-12-29
 
 - Neu: „SSIDs je Access Point“ in der Liste der Access Points. Eine Tabelle zeigt auf einen Blick, welcher Access Point welche SSID ausstrahlt, dazu die Sendeleistung je Band

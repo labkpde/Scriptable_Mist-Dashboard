@@ -4,6 +4,10 @@
 
 All notable changes to the Mist Dashboard. The newest version comes first. The script shows the same notes once after an update and later under Settings.
 
+## 1.45.0 – 2026-12-31
+
+- Touch and hold to copy: MAC address, IP address, name, serial number and other details on a client or device page. In lists and in the topology you choose what to copy
+
 ## 1.44.0 – 2026-12-29
 
 - New: “SSIDs per access point” in the access point list. One table shows which access point broadcasts which SSID, plus the transmit power per band
